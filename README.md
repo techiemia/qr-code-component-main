@@ -27,12 +27,9 @@ This is my solution coding challenge facilitated by frontendmentor.io. The chall
 ![](./images/QRcode.PNG)
 
 
-### Links
-
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
-
 ## My process
+
+I started off with building the skeleton of the QR code component. Each element has been given a unique class to identify. Once the skeleton was built, I began styling the elements.  I set the main container's dimensions to 402 x 874 (standard for iPhone 17) and set the color to a muted grey with a border-raidus to round out the edges. The card's dimensions were set at 302 x 474, with a white background and border-radius to round out the edges. The card's margin top and bottom provided the proper space above and below. Setting the body and its content to a flex display and adjusting the flex direction to column, allowed the content within the card to be centrally aligned and follow a directional flow across the main access point. Micellanous adjustments like font-family and font-colors were added in accordance to the design template that was provided. I used the darkest color for the header and the contrast color for the paragraph. 
 
 ### Built with
 
