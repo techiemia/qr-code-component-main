@@ -2,18 +2,17 @@
 
 .body{
     height:100dvh;
+    min-height:100vh;
     width:100dvw;
     display:flex;
     justify-content:center;
-    align-items:center;
-   
-
+    font-family: 'Outfit', sans-serif;
 }
 
 
 
 
-.main{
+.container{
     height:874px;
     width:402px;
     display:flex;
@@ -29,9 +28,9 @@
     display:flex;
     flex-direction:column;
     border-radius: 20px;
-    margin-top: 100px;
-    margin-bottom: 100px;
-    font-family: 'Outfit', sans-serif;
+   margin:100px;
+    
+  
     
 }
 
@@ -56,6 +55,9 @@
 }
 .attribution{
    margin:10px;
+   text-align:end;
+   position:absolute;
+   bottom:-300px;
 }
 
 
